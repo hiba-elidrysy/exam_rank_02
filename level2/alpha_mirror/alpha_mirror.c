@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/22 16:11:58 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/22 16:39:23 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/24 14:28:44 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 int	main(int argc, char **argv)
 {
 	char	*str;
-	char 	c;
+	char	c;
 
 	if (argc != 2)
 	{
